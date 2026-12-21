@@ -1,0 +1,17 @@
+Subject: Week 51 portfolio review - exceptions by Friday
+
+Hi,
+
+For this week's portfolio review I need an exceptions list from the Caldova project register.
+
+Please send me, by Friday 18 December 2026:
+1. Every project with an Overall RAG of Red.
+2. Any project with no status update for more than 14 days.
+3. The PM for each project.
+4. One next action for each project.
+
+Please reply to this email with a table. Nothing goes out to the wider team until I've reviewed it.
+
+Thanks,
+Daniel Okafor
+Head of the Project Office
