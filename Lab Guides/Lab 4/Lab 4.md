@@ -202,10 +202,6 @@ Three rules cause most upload failures. Find each one in the prompt:
     - +++Who is Microsoft's CEO?+++
     - +++Find filings mentioning Artificial Intelligence.+++
 
-## Quick troubleshooting
-
-[TABLE]
-
 ## Lab summary
 
 You built, checked and published the first version of Caldova's Project Office plugin, and Caldova's project managers can now research a listed client's filings from Cowork. In this lab you:
