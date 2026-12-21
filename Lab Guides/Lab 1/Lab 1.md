@@ -413,17 +413,6 @@ You'll build a separate agent, **Caldova Operations agent**, using the same skil
 | Saving changes | Select Update | Rebuild and Provision |
 | Version control | Not built in | Project files in source control |
 
-# Completion checklist
-
-- ☐ My Agent Builder agent has a separate skill and the client's report as knowledge.
-- ☐ A one-line request produces an evidence table and an email under 400 words.
-- ☐ A named recipient and a shorter word limit change the email as expected.
-- ☐ I verified two factual claims and two recommendation IDs in the PDF.
-- ☐ Missing current information is flagged as "Not reported", and nothing is sent.
-- ☐ An approved teammate ran the workflow without my conversation, checked the evidence, and knows they must review and send the email themselves.
-- ☐ The agent's responses matched the expected behavior in Task 6.
-- ☐ (Optional) My toolkit agent uses the same skill files, only the selected cloud report as knowledge, and passes tests 2 and 3.
-
 # Troubleshooting
 
 | **Problem** | **What to do** |
@@ -443,13 +432,3 @@ You'll build a separate agent, **Caldova Operations agent**, using the same skil
 - **Ground and limit.** Turning off extra work content keeps answers tied to the report.
 - **Missing is better than made up.** The agent should flag what the report doesn't contain.
 - **People stay in control.** The agent prepares text; a person reviews and sends it.
-
-# Helpful resources
-
-- Add skills in Agent Builder
-- Skills in declarative agents: packages, limits and supported tooling
-- Add knowledge sources in Agent Builder
-- Knowledge sources for declarative agents
-- Write effective declarative agent instructions
-- Create a declarative agent with Agents Toolkit
-- Declarative agent schema v1.9, including agent skills
