@@ -11,7 +11,8 @@
   4. Prints each answer, and the sources the REST answer used.
 
 .EXAMPLE
-  ./workiq-a2a-rest.ps1 -TenantId <TENANT_ID> -ClientId <APP_ID>
+  powershell -ExecutionPolicy Bypass -File .\workiq-a2a-rest.ps1 -TenantId <TENANT_ID> -ClientId <APP_ID>
+  (Replace both placeholders, including the < >, with your IDs. Runs in Windows PowerShell 5.1 or PowerShell 7.)
 #>
 param(
     [Parameter(Mandatory = $true)] [string] $TenantId,
@@ -28,11 +29,27 @@ $authUrl  = "https://login.microsoftonline.com/$TenantId/oauth2/v2.0"
 $a2aUrl   = "https://workiq.svc.cloud.microsoft/a2a/"
 $restBase = if ($UseBeta) { "https://workiq.svc.cloud.microsoft/rest/beta/conversations" } else { "https://workiq.svc.cloud.microsoft/rest/conversations" }
 
+# Works in Windows PowerShell 5.1 and PowerShell 7.
+[Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+
 $tz       = [System.TimeZoneInfo]::Local
-$ianaTz   = $null
-[void][System.TimeZoneInfo]::TryConvertWindowsIdToIanaId($tz.Id, [ref]$ianaTz)
-if (-not $ianaTz) { $ianaTz = $tz.Id }
 $tzOffset = [int]$tz.GetUtcOffset([DateTime]::Now).TotalMinutes
+$ianaTz   = $null
+# Map the Windows time zone to the IANA name Work IQ expects (no .NET 6 APIs needed).
+if (-not $ianaTz) {
+    $map = @{
+        "India Standard Time"        = "Asia/Kolkata"
+        "UTC"                        = "Etc/UTC"
+        "GMT Standard Time"          = "Europe/London"
+        "Eastern Standard Time"      = "America/New_York"
+        "Central Standard Time"      = "America/Chicago"
+        "Pacific Standard Time"      = "America/Los_Angeles"
+        "Singapore Standard Time"    = "Asia/Singapore"
+        "AUS Eastern Standard Time"  = "Australia/Sydney"
+        "W. Europe Standard Time"    = "Europe/Berlin"
+    }
+    if ($map.ContainsKey($tz.Id)) { $ianaTz = $map[$tz.Id] } else { $ianaTz = "Etc/UTC" }
+}
 
 # --- 1. Sign in once (device code flow) ----------------------------------------
 $dc = Invoke-RestMethod -Method Post -Uri "$authUrl/devicecode" -Body @{ client_id = $ClientId; scope = $scope }
