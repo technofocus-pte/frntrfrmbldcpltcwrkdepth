@@ -1,4 +1,4 @@
-# Lab 1 — Get to know Cowork
+# Lab 1 — Get to know Cowork: an Outlook draft from a PDF, an interactive sales dashboard and a Planner campaign
 
 **Objective.** Delegate three tasks to Cowork: turn a PDF into an Outlook draft, turn a SharePoint workbook into an interactive dashboard plus email, and turn the dashboard's findings into a Planner campaign. Then explain how delegating differs from chatting.
 
