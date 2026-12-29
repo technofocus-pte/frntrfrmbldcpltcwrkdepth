@@ -1,4 +1,4 @@
-# Lab 6 - The Controlled Copilot Cowork Pilot – Estimating Usage, Managing Spend
+# Lab 12 - The Controlled Copilot Cowork Pilot – Estimating Usage, Managing Spend
 
 **Estimated duration:** 40 minutes
 
