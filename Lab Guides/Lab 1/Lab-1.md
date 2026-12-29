@@ -1,11 +1,5 @@
 # Lab 1 — Get to know Cowork
 
-> **Day 1 · Lab 1 of 6** · [All labs](../README.md) · [Lab 2 →](../lab-02-build-a-skill/README.md)
-
-| Day | Level | Persona | Duration | Tool |
-|-----|-------|---------|----------|------|
-| 1 | 200 | Business user | 45 minutes | Cowork, Outlook, SharePoint, Planner |
-
 **Objective.** Delegate three tasks to Cowork: turn a PDF into an Outlook draft, turn a SharePoint workbook into an interactive dashboard plus email, and turn the dashboard's findings into a Planner campaign. Then explain how delegating differs from chatting.
 
 **Why it matters.** Chat answers you; Cowork does the work. You hand over an outcome, Cowork works through the steps, and you get back something finished to review. Judge a Cowork task by whether the thing actually got done, not by how good the reply reads.
