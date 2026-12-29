@@ -35,23 +35,23 @@ The finance team wants the pilot run as a FinOps exercise: know what it will cos
 
 1. Sign in to the **Microsoft 365 admin center** at +++https://admin.microsoft.com+++.
 
-    ![](./images/image1.png)
+    ![](./media/image1.png)
 
 2. In the left navigation, select **Copilot**, then **Cost management**.
 
-    ![](./images/image2.png)
+    ![](./media/image2.png)
 
 ### Task 2: Activate usage-based billing
 
 1. If usage-based billing is not yet on, click **Get Started**. A panel titled **Activate the default spending policy for your organization** opens.
 
-    ![](./images/image3.png)
+    ![](./media/image3.png)
 
 2. Review the default policy before you activate it, and confirm it does not give Cowork to more people than the pilot. Cancel if the defaults are broader than you want.
 
-    ![](./images/image4.png)
+    ![](./media/image4.png)
 
-    ![](./images/image5.png)
+    ![](./media/image5.png)
 
 > **Note:** Cowork is off until a spending policy includes the user and selects Cowork. A user outside every Cowork policy cannot run Cowork.
 
@@ -65,15 +65,15 @@ Microsoft publishes no fixed price per task, so you combine the Cowork estimator
 
 2. Enter +++40+++ Corporate Knowledge Workers.
 
-    ![](./images/image6.png)
+    ![](./media/image6.png)
 
 3. Assign the users to light, medium and heavy usage profiles. For the lab, use +++20+++ light, +++15+++ medium and +++5+++ heavy. Keep the other numbers as they are.
 
-    ![](./images/image7.png)
+    ![](./media/image7.png)
 
 4. Review the summary: **Estimated monthly Copilot Credits**, **Estimated monthly Cowork budget** and **Average price per user per month**.
 
-    ![](./images/image8.png)
+    ![](./media/image8.png)
 
 5. Record the three figures. Treat them as a starting point, not a quote.
 
@@ -83,33 +83,33 @@ Microsoft publishes no fixed price per task, so you combine the Cowork estimator
 
 2. Switch to the **Cowork** tab.
 
-    ![](./images/image9.png)
+    ![](./media/image9.png)
 
 3. **Use the following prompt as the Light task and record the number of credits used:**
 
     +++Draft a polite email to the Clinical Operations team reminding them that site activation checklists for Study CAL-204 are due this Friday. Keep it under 120 words.+++
 
-    ![](./images/image10.png)
+    ![](./media/image10.png)
 
-    ![](./images/image11.png)
+    ![](./media/image11.png)
 
-    ![](./images/image12.png)
+    ![](./media/image12.png)
 
 4. **Use the following prompt as the Medium task and record the number of credits used:**
 
     +++Create a one-page SOP draft titled "Reviewing Clinical Study Reports for Consistency" with purpose, scope, roles, step-by-step procedure, and a short revision history table.+++
 
-    ![](./images/image13.png)
+    ![](./media/image13.png)
 
-    ![](./images/image14.png)
+    ![](./media/image14.png)
 
 5. **Use the following prompt as the Heavy task and record the output:**
 
     +++Create a 6-slide PowerPoint for a leadership update on the CAL-204 study: status, enrollment, key risks, mitigation actions, timeline, and decisions needed. Use fictional figures, and add speaker notes.+++
 
-    ![](./images/image15.png)
+    ![](./media/image15.png)
 
-    ![](./images/image16.png)
+    ![](./media/image16.png)
 
 6. Record the credits per task for each user.
 
@@ -123,35 +123,35 @@ A spending policy decides who can use Cowork, how many credits they can consume 
 
 1. In the Microsoft 365 admin center, go to **Copilot** > **Cost management**.
 
-    ![](./images/image17.png)
+    ![](./media/image17.png)
 
 2. Select the **Configuration** tab and click **+ Add spending policy**.
 
-    ![](./images/image18.png)
+    ![](./media/image18.png)
 
 3. Enter the policy name +++Caldova Cowork Pilot Policy+++.
 
-    ![](./images/image19.png)
+    ![](./media/image19.png)
 
 4. Set the policy scope to the 40 pilot users listed in **Caldova_Pilot_Users.csv**.
 
-    ![](./images/image20.png)
+    ![](./media/image20.png)
 
 ### Task 2: Set the limits
 
 1. Set the **Monthly spending limit for policy** to +++260000+++ credits (about $2,600). This sits just above the 252,000-credit planning budget.
 
-    ![](./images/image21.png)
+    ![](./media/image21.png)
 
 2. Set the **monthly per-user limit** to +++12000+++ credits (about $120). Microsoft requires at least 2,000 credits per user per month for Cowork.
 
-    ![](./images/image22.png)
+    ![](./media/image22.png)
 
     > **Note:** Confirm whether your tenant shows limits in credits or in dollars. Set the per-user limit as a guardrail for heavy users, not as an equal share: an equal share of the planning budget is 6,300 credits per user.
 
 3. Click **Next**, review the **Billing method** and summary, and click **Create policy**.
 
-    ![](./images/image23.png)
+    ![](./media/image23.png)
 
 > **FinOps tip:** Pay-as-you-go is the recommended starting point while there is no usage baseline. Move to a Copilot Credit Pre-purchase plan (P3) or prepaid capacity once usage is predictable. Some partner guidance suggests covering about 70–75% of monthly usage with prepaid capacity, not 100%.
 
@@ -161,15 +161,15 @@ A spending policy decides who can use Cowork, how many credits they can consume 
 
 1. Go to **Copilot** > **Cost management** > **Configuration**.
 
-    ![](./images/image24.png)
+    ![](./media/image24.png)
 
 2. Select **Caldova Cowork Pilot Policy**.
 
-    ![](./images/image25.png)
+    ![](./media/image25.png)
 
 3. Turn the **Alerts** toggle on. Under the usage threshold for the policy, set alerts at +++75+++% of the policy limit.
 
-    ![](./images/image26.png)
+    ![](./media/image26.png)
 
 4. Add the admin mailbox and the finance owner as recipients and click **Save**.
 
@@ -179,7 +179,7 @@ A spending policy decides who can use Cowork, how many credits they can consume 
 
 2. Confirm they can see the credits used this month and the credits remaining.
 
-    ![](./images/image27.png)
+    ![](./media/image27.png)
 
 > **FinOps tip:** Users who can see their own usage change their behavior. Share the /cost habit during pilot onboarding.
 
@@ -187,11 +187,11 @@ A spending policy decides who can use Cowork, how many credits they can consume 
 
 1. Open the **Consumption** tab.
 
-    ![](./images/image28.png)
+    ![](./media/image28.png)
 
 2. Review credits by spending policy, user and service.
 
-    ![](./images/image29.png)
+    ![](./media/image29.png)
 
 3. Compare the actual credits per task with the 80-credit assumption from Exercise 2.
 
