@@ -1,0 +1,13 @@
+ProjectID,Client,ProjectName,ProjectManager,Status,NextMilestone,MilestoneDue,PercentComplete,BudgetUSD,SpentUSD,LastUpdate,RiskNote
+PRJ-2041,Northwind Traders,ERP rollout - phase 2,Ananya,Red,User acceptance testing,2027-01-08,62,480000,455000,2026-12-14,Data migration defects blocking UAT; budget nearly used
+PRJ-2042,Fabrikam,Customer portal redesign,Ananya,Amber,Design sign-off,2026-12-22,48,210000,118000,2026-12-12,Client design approver on leave until 21 Dec
+PRJ-2043,Contoso,Data platform migration,Ananya,Green,Pilot cutover,2027-02-05,35,650000,190000,2026-12-11,On track
+PRJ-2044,Tailspin Toys,Supply chain analytics,Ananya,Amber,Dashboard release 1,2026-12-30,71,150000,121000,2026-12-13,Two data feeds still unavailable from client
+PRJ-2045,Woodgrove Bank,Compliance reporting automation,Ananya,Red,Regulator demo,2026-12-19,55,320000,298000,2026-12-14,Key developer left; demo date at risk
+PRJ-2046,Litware,Field service mobile app,Ananya,Green,Beta release,2027-01-20,40,275000,96000,2026-12-10,On track
+PRJ-2047,Adventure Works,Ecommerce replatforming,Ananya,Green,Catalog migration,2027-01-15,58,540000,301000,2026-12-12,On track
+PRJ-2048,Wide World Importers,Warehouse IoT pilot,Ananya,Amber,Sensor installation,2027-01-06,30,190000,88000,2026-12-09,Hardware delivery delayed by two weeks
+PRJ-2049,Proseware,HR self-service portal,Ananya,Green,Go-live,2027-03-01,22,130000,27000,2026-12-08,On track
+PRJ-2050,Fourth Coffee,Loyalty program analytics,Ananya,Green,Model validation,2027-01-29,66,110000,64000,2026-12-11,On track
+PRJ-2051,Northwind Traders,Sales forecasting model,Ananya,Amber,Forecast accuracy review,2026-12-27,80,95000,90000,2026-12-14,Spend at 95% of budget with work remaining
+PRJ-2052,Contoso,Identity modernization,Ananya,Green,Directory sync go-live,2027-02-12,45,220000,97000,2026-12-10,On track
